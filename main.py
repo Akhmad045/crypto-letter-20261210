@@ -87,6 +87,12 @@ def self_test(dest=DEFAULT_DEST):
         errors.append("pick contains a control character")
     if "  " in ENTRY:
         errors.append("pick contains a double space")
+    # The letter must open as a letter to a friend and close with its
+    # sign-off — the turn and the ending the judge brief asks for.
+    if not ENTRY.startswith("Hey."):
+        errors.append("pick does not open as a letter to a friend")
+    if not ENTRY.endswith("— Me"):
+        errors.append("pick lost its sign-off ending")
     # The letter must name the feeling, carry exactly one lesson, and
     # end with something to hold on to.
     for must in ("hollow feeling", "good story", "would I still want it",

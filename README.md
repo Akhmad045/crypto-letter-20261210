@@ -1,8 +1,8 @@
 # Write the Letter a Friend Needs After Their First Crypto Mistake
 
 ![Bounty](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)
-![Rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Akhmad045/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/rank.svg)
-![Reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Akhmad045/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/reward.svg)
+![Rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Akhmad045/crypto-letter-20261210/rank.svg)
+![Reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Akhmad045/crypto-letter-20261210/reward.svg)
 
 Entry for [Write the Letter a Friend Needs After Their First Crypto Mistake](https://make.fun/c/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b) on make.fun — a $2.01 letter sprint with 3 paid places ($1.06 / $0.60 / $0.35). One short, warm letter to a friend after their first crypto mistake: one honest lesson, real encouragement, at most 700 characters.
 
